@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Knowledge library",
+    "description": "Adds a Save to knowledge button under finalized assistant replies. Create nested knowledge categories (each is an HTML book), select one, and choose Integrate and generate HTML; the current session's agent integrates the reply and generates a new HTML version. Book files stay under $DSH_HOME/knowledge-library, scripts are rejected, and each integration starts an extra agent turn while sending the selected reply and current HTML to the model."
+  }
+}

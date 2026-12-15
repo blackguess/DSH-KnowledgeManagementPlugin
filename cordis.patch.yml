@@ -1,0 +1,3 @@
+- insert:
+    - id: knowledge-manager
+      name: '@local/dsh-knowledge-manager'
